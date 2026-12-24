@@ -1,0 +1,18 @@
+{
+  "url": "https://rpachallenge.com/assets/rpaStockMarket/index.html",
+  "headless": false,
+  "page_timeout_seconds": 60,
+  "reading_interval_seconds": 4,
+  "retries": 1,
+  "threshold": "70",
+  "alert_company": "Exenon UI Pharma",
+  "email_to": "alerts@example.com",
+  "email_from": "pricebot@example.com",
+  "email_subject_prefix": "[Price bot]",
+  "expected_prices": {
+    "Exenon UI Pharma": "75",
+    "WEX Academy Inc.": "50",
+    "Exxon RPA Corp.": "40"
+  },
+  "results_file": "output/results.xlsx"
+}

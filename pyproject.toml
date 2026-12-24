@@ -1,0 +1,10 @@
+[project]
+name = "stock-price-bot"
+version = "0.1.0"
+description = "Playwright bot for the RPA Stock Market challenge, following the price-rule-playground flow (Steps 1-10)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.49",
+    "openpyxl>=3.1",
+]
